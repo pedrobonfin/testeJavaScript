@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testes de JavaScript</title>
+    <link rel="stylesheet" href="_css/style.css">
+</head>
+
+<body>
+
+    <p id="p">Exercício 04</p>
+
+    <button type="button" id="verde" onclick="alert('Confirmado!')">Confirma</button>
+    <button type="button" id="vermelho" onclick="alert('Cancelado!')">Cancela</button>
+    <button type="button" id="amarelo" onclick="alert('Limpo!')">Limpa</button>
+
+    <p id="p2"></p>
+
+    <p id="pimg"><img src="" alt="" id="img" onclick="alert('JavaScript')"></p>
+
+    <button type="button" onclick="window.print()">Imprimir</button>
+
+    <script>
+        document.getElementById("p2").innerHTML = document.title;
+        document.getElementById("img").src = "_imagens/JS.png";
+    </script>
+
+</body>
+
+</html>
